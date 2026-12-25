@@ -2,6 +2,10 @@
 
 Turn a syllabus or course notes into a revision plan. Upload a PDF or DOCX, ask which topics deserve attention, then use follow-up questions to check your understanding.
 
+![exambot-ai local interface](interface.png)
+
+*Local interface preview without a connected backend.*
+
 ## Request flow
 
 ```mermaid
